@@ -1,0 +1,27 @@
+{
+ "generated_at": "2026-12-05T23:40:13+00:00",
+ "service_dates": [
+  "20261205",
+  "20261206",
+  "20261207",
+  "20261208",
+  "20261209",
+  "20261210",
+  "20261211",
+  "20261212",
+  "20261213",
+  "20261214",
+  "20261215",
+  "20261216",
+  "20261217",
+  "20261218"
+ ],
+ "source_url": "https://api.stm.info/pub/i3/v1c/api",
+ "lines_read": 401,
+ "lines_detoured": 77,
+ "requests_made": 479,
+ "attribution": "Source data: Societe de transport de Montreal (STM), licensed CC-BY 4.0. This is an unofficial derived feed.",
+ "entities": 90,
+ "modifications": 103,
+ "stops_defined": 24
+}
