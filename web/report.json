@@ -1,0 +1,2032 @@
+{
+ "generated_at": "2026-12-12T15:15:21+00:00",
+ "service_dates": [
+  "20261212",
+  "20261213",
+  "20261214",
+  "20261215",
+  "20261216",
+  "20261217",
+  "20261218",
+  "20261219",
+  "20261220",
+  "20261221",
+  "20261222",
+  "20261223",
+  "20261224",
+  "20261225"
+ ],
+ "source_url": "https://api.stm.info/pub/i3/v1c/api",
+ "lines_read": 401,
+ "lines_detoured": 71,
+ "requests_made": 473,
+ "attribution": "Source data: Societe de transport de Montreal (STM), licensed CC-BY 4.0. This is an unofficial derived feed.",
+ "entities": 86,
+ "modifications": 100,
+ "stops_defined": 23,
+ "lines_with_nothing_to_say": 0,
+ "detours": [
+  {
+   "entity_id": "web_detour_100_16",
+   "route_pattern_id": "100_16",
+   "route_id": "100",
+   "direction": "W",
+   "line_description": "Crémazie",
+   "trips": 9,
+   "modifications": [
+    {
+     "start_stop_sequence": 5,
+     "end_stop_sequence": 10,
+     "cancelled_stop_ids": [
+      "55855",
+      "55602",
+      "62018",
+      "55511",
+      "55494",
+      "62033"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_2171",
+      "temp_stop_1358",
+      "temp_stop_1825"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_100_18",
+   "route_pattern_id": "100_18",
+   "route_id": "100",
+   "direction": "W",
+   "line_description": "Crémazie",
+   "trips": 263,
+   "modifications": [
+    {
+     "start_stop_sequence": 22,
+     "end_stop_sequence": 27,
+     "cancelled_stop_ids": [
+      "55855",
+      "55602",
+      "62018",
+      "55511",
+      "55494",
+      "62033"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_2171",
+      "temp_stop_1358",
+      "temp_stop_1825"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_108_12",
+   "route_pattern_id": "108_12",
+   "route_id": "108",
+   "direction": "E",
+   "line_description": "Bannantyne",
+   "trips": 200,
+   "modifications": [
+    {
+     "start_stop_sequence": 1,
+     "end_stop_sequence": 1,
+     "cancelled_stop_ids": [],
+     "replacement_stop_ids": [
+      "56703",
+      "56552"
+     ],
+     "kept_stop_id": "56703"
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_108_13",
+   "route_pattern_id": "108_13",
+   "route_id": "108",
+   "direction": "W",
+   "line_description": "Bannantyne",
+   "trips": 196,
+   "modifications": [
+    {
+     "start_stop_sequence": 27,
+     "end_stop_sequence": 27,
+     "cancelled_stop_ids": [
+      "56703"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_110_21",
+   "route_pattern_id": "110_21",
+   "route_id": "110",
+   "direction": "E",
+   "line_description": "Centrale",
+   "trips": 213,
+   "modifications": [
+    {
+     "start_stop_sequence": 8,
+     "end_stop_sequence": 8,
+     "cancelled_stop_ids": [
+      "57342"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    },
+    {
+     "start_stop_sequence": 19,
+     "end_stop_sequence": 21,
+     "cancelled_stop_ids": [
+      "57260",
+      "57315",
+      "57263"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_1780"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_117_7",
+   "route_pattern_id": "117_7",
+   "route_id": "117",
+   "direction": "N",
+   "line_description": "O'Brien",
+   "trips": 93,
+   "modifications": [
+    {
+     "start_stop_sequence": 24,
+     "end_stop_sequence": 24,
+     "cancelled_stop_ids": [
+      "53800"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_2708"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_125_13",
+   "route_pattern_id": "125_13",
+   "route_id": "125",
+   "direction": "E",
+   "line_description": "Ontario",
+   "trips": 205,
+   "modifications": [
+    {
+     "start_stop_sequence": 2,
+     "end_stop_sequence": 3,
+     "cancelled_stop_ids": [
+      "52439",
+      "52517"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    },
+    {
+     "start_stop_sequence": 7,
+     "end_stop_sequence": 9,
+     "cancelled_stop_ids": [
+      "52646",
+      "52664",
+      "52681"
+     ],
+     "replacement_stop_ids": [
+      "52570"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_125_14",
+   "route_pattern_id": "125_14",
+   "route_id": "125",
+   "direction": "W",
+   "line_description": "Ontario",
+   "trips": 209,
+   "modifications": [
+    {
+     "start_stop_sequence": 40,
+     "end_stop_sequence": 40,
+     "cancelled_stop_ids": [
+      "52438"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_129_31",
+   "route_pattern_id": "129_31",
+   "route_id": "129",
+   "direction": "N",
+   "line_description": "Côte-Sainte-Catherine",
+   "trips": 153,
+   "modifications": [
+    {
+     "start_stop_sequence": 1,
+     "end_stop_sequence": 1,
+     "cancelled_stop_ids": [
+      "59309"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_129_36",
+   "route_pattern_id": "129_36",
+   "route_id": "129",
+   "direction": "N",
+   "line_description": "Côte-Sainte-Catherine",
+   "trips": 2,
+   "modifications": [
+    {
+     "start_stop_sequence": 1,
+     "end_stop_sequence": 1,
+     "cancelled_stop_ids": [
+      "59309"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_131_6",
+   "route_pattern_id": "131_6",
+   "route_id": "131",
+   "direction": "N",
+   "line_description": "De l'Assomption",
+   "trips": 247,
+   "modifications": [
+    {
+     "start_stop_sequence": 14,
+     "end_stop_sequence": 14,
+     "cancelled_stop_ids": [
+      "54952"
+     ],
+     "replacement_stop_ids": [
+      "54960"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_131_7",
+   "route_pattern_id": "131_7",
+   "route_id": "131",
+   "direction": "S",
+   "line_description": "De l'Assomption",
+   "trips": 253,
+   "modifications": [
+    {
+     "start_stop_sequence": 1,
+     "end_stop_sequence": 1,
+     "cancelled_stop_ids": [
+      "54952"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_1529"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_131_8",
+   "route_pattern_id": "131_8",
+   "route_id": "131",
+   "direction": "S",
+   "line_description": "De l'Assomption",
+   "trips": 34,
+   "modifications": [
+    {
+     "start_stop_sequence": 3,
+     "end_stop_sequence": 3,
+     "cancelled_stop_ids": [
+      "54952"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_1529"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_131_9",
+   "route_pattern_id": "131_9",
+   "route_id": "131",
+   "direction": "N",
+   "line_description": "De l'Assomption",
+   "trips": 32,
+   "modifications": [
+    {
+     "start_stop_sequence": 14,
+     "end_stop_sequence": 14,
+     "cancelled_stop_ids": [],
+     "replacement_stop_ids": [
+      "60588",
+      "temp_stop_1529"
+     ],
+     "kept_stop_id": "60588"
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_140_15",
+   "route_pattern_id": "140_15",
+   "route_id": "140",
+   "direction": "E",
+   "line_description": "Fleury",
+   "trips": 177,
+   "modifications": [
+    {
+     "start_stop_sequence": 57,
+     "end_stop_sequence": 57,
+     "cancelled_stop_ids": [
+      "62045"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_2340"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_140_17",
+   "route_pattern_id": "140_17",
+   "route_id": "140",
+   "direction": "E",
+   "line_description": "Fleury",
+   "trips": 39,
+   "modifications": [
+    {
+     "start_stop_sequence": 56,
+     "end_stop_sequence": 56,
+     "cancelled_stop_ids": [
+      "62045"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_2340"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_140_19",
+   "route_pattern_id": "140_19",
+   "route_id": "140",
+   "direction": "W",
+   "line_description": "Fleury",
+   "trips": 186,
+   "modifications": [
+    {
+     "start_stop_sequence": 1,
+     "end_stop_sequence": 1,
+     "cancelled_stop_ids": [
+      "62045"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    },
+    {
+     "start_stop_sequence": 57,
+     "end_stop_sequence": 57,
+     "cancelled_stop_ids": [
+      "61021"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_140_20",
+   "route_pattern_id": "140_20",
+   "route_id": "140",
+   "direction": "W",
+   "line_description": "Fleury",
+   "trips": 35,
+   "modifications": [
+    {
+     "start_stop_sequence": 1,
+     "end_stop_sequence": 1,
+     "cancelled_stop_ids": [
+      "62045"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    },
+    {
+     "start_stop_sequence": 57,
+     "end_stop_sequence": 57,
+     "cancelled_stop_ids": [
+      "61021"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_141_18",
+   "route_pattern_id": "141_18",
+   "route_id": "141",
+   "direction": "E",
+   "line_description": "Jean-Talon Est",
+   "trips": 500,
+   "modifications": [
+    {
+     "start_stop_sequence": 1,
+     "end_stop_sequence": 1,
+     "cancelled_stop_ids": [
+      "54184"
+     ],
+     "replacement_stop_ids": [
+      "51570",
+      "60771"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_144_7",
+   "route_pattern_id": "144_7",
+   "route_id": "144",
+   "direction": "E",
+   "line_description": "Des Pins",
+   "trips": 240,
+   "modifications": [
+    {
+     "start_stop_sequence": 10,
+     "end_stop_sequence": 11,
+     "cancelled_stop_ids": [
+      "53843",
+      "52140"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_2536"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_14_10",
+   "route_pattern_id": "14_10",
+   "route_id": "14",
+   "direction": "S",
+   "line_description": "Atateken",
+   "trips": 97,
+   "modifications": [
+    {
+     "start_stop_sequence": 18,
+     "end_stop_sequence": 20,
+     "cancelled_stop_ids": [
+      "52954",
+      "52930",
+      "54013"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_2258"
+     ],
+     "kept_stop_id": null
+    },
+    {
+     "start_stop_sequence": 24,
+     "end_stop_sequence": 24,
+     "cancelled_stop_ids": [
+      "53674"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_14_9",
+   "route_pattern_id": "14_9",
+   "route_id": "14",
+   "direction": "N",
+   "line_description": "Atateken",
+   "trips": 100,
+   "modifications": [
+    {
+     "start_stop_sequence": 1,
+     "end_stop_sequence": 2,
+     "cancelled_stop_ids": [
+      "53674",
+      "52976"
+     ],
+     "replacement_stop_ids": [
+      "52968"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_150_7",
+   "route_pattern_id": "150_7",
+   "route_id": "150",
+   "direction": "E",
+   "line_description": "René-Lévesque",
+   "trips": 221,
+   "modifications": [
+    {
+     "start_stop_sequence": 19,
+     "end_stop_sequence": 19,
+     "cancelled_stop_ids": [
+      "53032"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_1497"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_16_9",
+   "route_pattern_id": "16_9",
+   "route_id": "16",
+   "direction": "E",
+   "line_description": "Graham",
+   "trips": 162,
+   "modifications": [
+    {
+     "start_stop_sequence": 33,
+     "end_stop_sequence": 33,
+     "cancelled_stop_ids": [
+      "51065"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_17_14",
+   "route_pattern_id": "17_14",
+   "route_id": "17",
+   "direction": "N",
+   "line_description": "Décarie",
+   "trips": 168,
+   "modifications": [
+    {
+     "start_stop_sequence": 7,
+     "end_stop_sequence": 7,
+     "cancelled_stop_ids": [],
+     "replacement_stop_ids": [
+      "61993",
+      "51523"
+     ],
+     "kept_stop_id": "51523"
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_17_15",
+   "route_pattern_id": "17_15",
+   "route_id": "17",
+   "direction": "S",
+   "line_description": "Décarie",
+   "trips": 161,
+   "modifications": [
+    {
+     "start_stop_sequence": 31,
+     "end_stop_sequence": 32,
+     "cancelled_stop_ids": [
+      "51491",
+      "61992"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_1045",
+      "temp_stop_2133"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_180_17",
+   "route_pattern_id": "180_17",
+   "route_id": "180",
+   "direction": "W",
+   "line_description": "De Salaberry",
+   "trips": 216,
+   "modifications": [
+    {
+     "start_stop_sequence": 30,
+     "end_stop_sequence": 30,
+     "cancelled_stop_ids": [],
+     "replacement_stop_ids": [
+      "54319",
+      "temp_stop_2418"
+     ],
+     "kept_stop_id": "54319"
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_186_14",
+   "route_pattern_id": "186_14",
+   "route_id": "186",
+   "direction": "W",
+   "line_description": "Sherbrooke-Est",
+   "trips": 235,
+   "modifications": [
+    {
+     "start_stop_sequence": 3,
+     "end_stop_sequence": 3,
+     "cancelled_stop_ids": [
+      "53573"
+     ],
+     "replacement_stop_ids": [
+      "61724"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_195_23",
+   "route_pattern_id": "195_23",
+   "route_id": "195",
+   "direction": "W",
+   "line_description": "Dorval / Angrignon",
+   "trips": 210,
+   "modifications": [
+    {
+     "start_stop_sequence": 26,
+     "end_stop_sequence": 26,
+     "cancelled_stop_ids": [
+      "57350"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    },
+    {
+     "start_stop_sequence": 31,
+     "end_stop_sequence": 33,
+     "cancelled_stop_ids": [
+      "57345",
+      "57295",
+      "57293"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_195_24",
+   "route_pattern_id": "195_24",
+   "route_id": "195",
+   "direction": "E",
+   "line_description": "Dorval / Angrignon",
+   "trips": 206,
+   "modifications": [
+    {
+     "start_stop_sequence": 29,
+     "end_stop_sequence": 31,
+     "cancelled_stop_ids": [
+      "57294",
+      "57296",
+      "60397"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    },
+    {
+     "start_stop_sequence": 33,
+     "end_stop_sequence": 38,
+     "cancelled_stop_ids": [
+      "57239",
+      "57253",
+      "57254",
+      "57260",
+      "57315",
+      "57263"
+     ],
+     "replacement_stop_ids": [
+      "57252",
+      "temp_stop_1780"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_195_25",
+   "route_pattern_id": "195_25",
+   "route_id": "195",
+   "direction": "W",
+   "line_description": "Dorval / Angrignon",
+   "trips": 4,
+   "modifications": [
+    {
+     "start_stop_sequence": 26,
+     "end_stop_sequence": 26,
+     "cancelled_stop_ids": [
+      "57350"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    },
+    {
+     "start_stop_sequence": 31,
+     "end_stop_sequence": 33,
+     "cancelled_stop_ids": [
+      "57345",
+      "57295",
+      "57293"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_197_23",
+   "route_pattern_id": "197_23",
+   "route_id": "197",
+   "direction": "E",
+   "line_description": "Rosemont",
+   "trips": 100,
+   "modifications": [
+    {
+     "start_stop_sequence": 39,
+     "end_stop_sequence": 41,
+     "cancelled_stop_ids": [
+      "54290",
+      "54291",
+      "54292"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_202_23",
+   "route_pattern_id": "202_23",
+   "route_id": "202",
+   "direction": "E",
+   "line_description": "Dawson",
+   "trips": 194,
+   "modifications": [
+    {
+     "start_stop_sequence": 58,
+     "end_stop_sequence": 61,
+     "cancelled_stop_ids": [
+      "55842",
+      "55844",
+      "55601",
+      "55622"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_202_24",
+   "route_pattern_id": "202_24",
+   "route_id": "202",
+   "direction": "W",
+   "line_description": "Dawson",
+   "trips": 204,
+   "modifications": [
+    {
+     "start_stop_sequence": 21,
+     "end_stop_sequence": 24,
+     "cancelled_stop_ids": [
+      "55855",
+      "55602",
+      "55779",
+      "55860"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_2171"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_202_25",
+   "route_pattern_id": "202_25",
+   "route_id": "202",
+   "direction": "E",
+   "line_description": "Dawson",
+   "trips": 16,
+   "modifications": [
+    {
+     "start_stop_sequence": 18,
+     "end_stop_sequence": 21,
+     "cancelled_stop_ids": [
+      "55842",
+      "55844",
+      "55601",
+      "55622"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_205_10",
+   "route_pattern_id": "205_10",
+   "route_id": "205",
+   "direction": "E",
+   "line_description": "Gouin",
+   "trips": 187,
+   "modifications": [
+    {
+     "start_stop_sequence": 17,
+     "end_stop_sequence": 17,
+     "cancelled_stop_ids": [
+      "58159"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_209_12",
+   "route_pattern_id": "209_12",
+   "route_id": "209",
+   "direction": "S",
+   "line_description": "Des Sources / YUL Aéroport",
+   "trips": 216,
+   "modifications": [
+    {
+     "start_stop_sequence": 42,
+     "end_stop_sequence": 42,
+     "cancelled_stop_ids": [
+      "62027"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_2450"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_209_14",
+   "route_pattern_id": "209_14",
+   "route_id": "209",
+   "direction": "N",
+   "line_description": "Des Sources / YUL Aéroport",
+   "trips": 214,
+   "modifications": [
+    {
+     "start_stop_sequence": 1,
+     "end_stop_sequence": 1,
+     "cancelled_stop_ids": [
+      "62027"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_2450"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_20_10",
+   "route_pattern_id": "20_10",
+   "route_id": "20",
+   "direction": "W",
+   "line_description": "Crémazie / Marché Central",
+   "trips": 15,
+   "modifications": [
+    {
+     "start_stop_sequence": 13,
+     "end_stop_sequence": 15,
+     "cancelled_stop_ids": [
+      "53947",
+      "50669",
+      "50619"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_2400",
+      "50563"
+     ],
+     "kept_stop_id": null
+    },
+    {
+     "start_stop_sequence": 23,
+     "end_stop_sequence": 23,
+     "cancelled_stop_ids": [
+      "61021"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_20_7",
+   "route_pattern_id": "20_7",
+   "route_id": "20",
+   "direction": "W",
+   "line_description": "Crémazie / Marché Central",
+   "trips": 193,
+   "modifications": [
+    {
+     "start_stop_sequence": 12,
+     "end_stop_sequence": 14,
+     "cancelled_stop_ids": [
+      "53947",
+      "50669",
+      "50619"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_2400",
+      "50563"
+     ],
+     "kept_stop_id": null
+    },
+    {
+     "start_stop_sequence": 22,
+     "end_stop_sequence": 22,
+     "cancelled_stop_ids": [
+      "61021"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_211_23",
+   "route_pattern_id": "211_23",
+   "route_id": "211",
+   "direction": "W",
+   "line_description": "Bord-du-Lac",
+   "trips": 233,
+   "modifications": [
+    {
+     "start_stop_sequence": 1,
+     "end_stop_sequence": 1,
+     "cancelled_stop_ids": [
+      "61338"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_211_24",
+   "route_pattern_id": "211_24",
+   "route_id": "211",
+   "direction": "E",
+   "line_description": "Bord-du-Lac",
+   "trips": 220,
+   "modifications": [
+    {
+     "start_stop_sequence": 40,
+     "end_stop_sequence": 40,
+     "cancelled_stop_ids": [
+      "61329"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_211_25",
+   "route_pattern_id": "211_25",
+   "route_id": "211",
+   "direction": "W",
+   "line_description": "Bord-du-Lac",
+   "trips": 24,
+   "modifications": [
+    {
+     "start_stop_sequence": 1,
+     "end_stop_sequence": 1,
+     "cancelled_stop_ids": [
+      "61338"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_211_26",
+   "route_pattern_id": "211_26",
+   "route_id": "211",
+   "direction": "E",
+   "line_description": "Bord-du-Lac",
+   "trips": 24,
+   "modifications": [
+    {
+     "start_stop_sequence": 35,
+     "end_stop_sequence": 35,
+     "cancelled_stop_ids": [
+      "61329"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_214_3",
+   "route_pattern_id": "214_3",
+   "route_id": "214",
+   "direction": "E",
+   "line_description": "Stuart-Graham / YUL Aéroport",
+   "trips": 176,
+   "modifications": [
+    {
+     "start_stop_sequence": 3,
+     "end_stop_sequence": 4,
+     "cancelled_stop_ids": [
+      "61737",
+      "57515"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_214_4",
+   "route_pattern_id": "214_4",
+   "route_id": "214",
+   "direction": "W",
+   "line_description": "Stuart-Graham / YUL Aéroport",
+   "trips": 172,
+   "modifications": [
+    {
+     "start_stop_sequence": 3,
+     "end_stop_sequence": 5,
+     "cancelled_stop_ids": [
+      "57516",
+      "61736",
+      "62705"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_28_20",
+   "route_pattern_id": "28_20",
+   "route_id": "28",
+   "direction": "S",
+   "line_description": "Honoré-Beaugrand",
+   "trips": 215,
+   "modifications": [
+    {
+     "start_stop_sequence": 38,
+     "end_stop_sequence": 38,
+     "cancelled_stop_ids": [],
+     "replacement_stop_ids": [
+      "temp_stop_2320",
+      "53398"
+     ],
+     "kept_stop_id": "53398"
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_31_12",
+   "route_pattern_id": "31_12",
+   "route_id": "31",
+   "direction": "S",
+   "line_description": "Saint-Denis",
+   "trips": 185,
+   "modifications": [
+    {
+     "start_stop_sequence": 25,
+     "end_stop_sequence": 25,
+     "cancelled_stop_ids": [
+      "61908"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_350_4",
+   "route_pattern_id": "350_4",
+   "route_id": "350",
+   "direction": "E",
+   "line_description": "Verdun / LaSalle",
+   "trips": 25,
+   "modifications": [
+    {
+     "start_stop_sequence": 100,
+     "end_stop_sequence": 100,
+     "cancelled_stop_ids": [
+      "53032"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_1497"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_355_3",
+   "route_pattern_id": "355_3",
+   "route_id": "355",
+   "direction": "N",
+   "line_description": "Pie-IX",
+   "trips": 32,
+   "modifications": [
+    {
+     "start_stop_sequence": 18,
+     "end_stop_sequence": 18,
+     "cancelled_stop_ids": [
+      "53032"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_1497"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_358_4",
+   "route_pattern_id": "358_4",
+   "route_id": "358",
+   "direction": "E",
+   "line_description": "René-Lévesque",
+   "trips": 58,
+   "modifications": [
+    {
+     "start_stop_sequence": 18,
+     "end_stop_sequence": 18,
+     "cancelled_stop_ids": [
+      "53032"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_1497"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_360_5",
+   "route_pattern_id": "360_5",
+   "route_id": "360",
+   "direction": "E",
+   "line_description": "Av. des Pins",
+   "trips": 25,
+   "modifications": [
+    {
+     "start_stop_sequence": 10,
+     "end_stop_sequence": 11,
+     "cancelled_stop_ids": [
+      "53843",
+      "52140"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_2536"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_361_7",
+   "route_pattern_id": "361_7",
+   "route_id": "361",
+   "direction": "N",
+   "line_description": "Saint-Denis",
+   "trips": 87,
+   "modifications": [
+    {
+     "start_stop_sequence": 2,
+     "end_stop_sequence": 5,
+     "cancelled_stop_ids": [
+      "53811",
+      "52969",
+      "53998",
+      "53673"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_363_4",
+   "route_pattern_id": "363_4",
+   "route_id": "363",
+   "direction": "N",
+   "line_description": "Saint-Laurent",
+   "trips": 50,
+   "modifications": [
+    {
+     "start_stop_sequence": 2,
+     "end_stop_sequence": 3,
+     "cancelled_stop_ids": [
+      "53811",
+      "52947"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    },
+    {
+     "start_stop_sequence": 30,
+     "end_stop_sequence": 30,
+     "cancelled_stop_ids": [
+      "51205"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_2719"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_364_4",
+   "route_pattern_id": "364_4",
+   "route_id": "364",
+   "direction": "E",
+   "line_description": "Sherbrooke / Joseph-Renaud",
+   "trips": 28,
+   "modifications": [
+    {
+     "start_stop_sequence": 18,
+     "end_stop_sequence": 18,
+     "cancelled_stop_ids": [
+      "53032"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_1497"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_36_26",
+   "route_pattern_id": "36_26",
+   "route_id": "36",
+   "direction": "W",
+   "line_description": "Monk",
+   "trips": 221,
+   "modifications": [
+    {
+     "start_stop_sequence": 3,
+     "end_stop_sequence": 3,
+     "cancelled_stop_ids": [
+      "62354"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_2170",
+      "62168"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_371_4",
+   "route_pattern_id": "371_4",
+   "route_id": "371",
+   "direction": "N",
+   "line_description": "Décarie",
+   "trips": 35,
+   "modifications": [
+    {
+     "start_stop_sequence": 13,
+     "end_stop_sequence": 13,
+     "cancelled_stop_ids": [],
+     "replacement_stop_ids": [
+      "61993",
+      "51523"
+     ],
+     "kept_stop_id": "51523"
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_371_5",
+   "route_pattern_id": "371_5",
+   "route_id": "371",
+   "direction": "S",
+   "line_description": "Décarie",
+   "trips": 35,
+   "modifications": [
+    {
+     "start_stop_sequence": 52,
+     "end_stop_sequence": 52,
+     "cancelled_stop_ids": [
+      "61992"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_1045",
+      "temp_stop_1046",
+      "temp_stop_2133"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_378_5",
+   "route_pattern_id": "378_5",
+   "route_id": "378",
+   "direction": "E",
+   "line_description": "Sauvé / YUL Aéroport",
+   "trips": 20,
+   "modifications": [
+    {
+     "start_stop_sequence": 1,
+     "end_stop_sequence": 1,
+     "cancelled_stop_ids": [
+      "61626"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_2450"
+     ],
+     "kept_stop_id": null
+    },
+    {
+     "start_stop_sequence": 20,
+     "end_stop_sequence": 22,
+     "cancelled_stop_ids": [
+      "55844",
+      "55601",
+      "55622"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_378_6",
+   "route_pattern_id": "378_6",
+   "route_id": "378",
+   "direction": "W",
+   "line_description": "Sauvé / YUL Aéroport",
+   "trips": 15,
+   "modifications": [
+    {
+     "start_stop_sequence": 47,
+     "end_stop_sequence": 50,
+     "cancelled_stop_ids": [
+      "55855",
+      "55602",
+      "55779",
+      "55860"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_2171"
+     ],
+     "kept_stop_id": null
+    },
+    {
+     "start_stop_sequence": 67,
+     "end_stop_sequence": 67,
+     "cancelled_stop_ids": [
+      "61626"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_38_24",
+   "route_pattern_id": "38_24",
+   "route_id": "38",
+   "direction": "S",
+   "line_description": "De l'Église",
+   "trips": 199,
+   "modifications": [
+    {
+     "start_stop_sequence": 12,
+     "end_stop_sequence": 12,
+     "cancelled_stop_ids": [
+      "52060"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_411_10",
+   "route_pattern_id": "411_10",
+   "route_id": "411",
+   "direction": "W",
+   "line_description": "Express Lionel-Groulx",
+   "trips": 249,
+   "modifications": [
+    {
+     "start_stop_sequence": 1,
+     "end_stop_sequence": 1,
+     "cancelled_stop_ids": [
+      "61337"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_47_2",
+   "route_pattern_id": "47_2",
+   "route_id": "47",
+   "direction": "W",
+   "line_description": "Masson",
+   "trips": 201,
+   "modifications": [
+    {
+     "start_stop_sequence": 22,
+     "end_stop_sequence": 22,
+     "cancelled_stop_ids": [
+      "61369"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_47_7",
+   "route_pattern_id": "47_7",
+   "route_id": "47",
+   "direction": "E",
+   "line_description": "Masson",
+   "trips": 210,
+   "modifications": [
+    {
+     "start_stop_sequence": 2,
+     "end_stop_sequence": 3,
+     "cancelled_stop_ids": [
+      "61299",
+      "61301"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_48_38",
+   "route_pattern_id": "48_38",
+   "route_id": "48",
+   "direction": "E",
+   "line_description": "Perras",
+   "trips": 153,
+   "modifications": [
+    {
+     "start_stop_sequence": 3,
+     "end_stop_sequence": 3,
+     "cancelled_stop_ids": [
+      "50409"
+     ],
+     "replacement_stop_ids": [
+      "62757"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_48_39",
+   "route_pattern_id": "48_39",
+   "route_id": "48",
+   "direction": "E",
+   "line_description": "Perras",
+   "trips": 251,
+   "modifications": [
+    {
+     "start_stop_sequence": 3,
+     "end_stop_sequence": 3,
+     "cancelled_stop_ids": [
+      "50409"
+     ],
+     "replacement_stop_ids": [
+      "62757"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_49_44",
+   "route_pattern_id": "49_44",
+   "route_id": "49",
+   "direction": "E",
+   "line_description": "Maurice-Duplessis",
+   "trips": 350,
+   "modifications": [
+    {
+     "start_stop_sequence": 3,
+     "end_stop_sequence": 3,
+     "cancelled_stop_ids": [
+      "50409"
+     ],
+     "replacement_stop_ids": [
+      "62757"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_49_45",
+   "route_pattern_id": "49_45",
+   "route_id": "49",
+   "direction": "E",
+   "line_description": "Maurice-Duplessis",
+   "trips": 6,
+   "modifications": [
+    {
+     "start_stop_sequence": 3,
+     "end_stop_sequence": 3,
+     "cancelled_stop_ids": [
+      "50409"
+     ],
+     "replacement_stop_ids": [
+      "62757"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_50_14",
+   "route_pattern_id": "50_14",
+   "route_id": "50",
+   "direction": "W",
+   "line_description": "Vieux-Montréal / Vieux-Port",
+   "trips": 148,
+   "modifications": [
+    {
+     "start_stop_sequence": 14,
+     "end_stop_sequence": 15,
+     "cancelled_stop_ids": [
+      "53843",
+      "54346"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_1002"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_50_16",
+   "route_pattern_id": "50_16",
+   "route_id": "50",
+   "direction": "E",
+   "line_description": "Vieux-Montréal / Vieux-Port",
+   "trips": 148,
+   "modifications": [
+    {
+     "start_stop_sequence": 1,
+     "end_stop_sequence": 1,
+     "cancelled_stop_ids": [
+      "54346"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_1002"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_55_22",
+   "route_pattern_id": "55_22",
+   "route_id": "55",
+   "direction": "N",
+   "line_description": "Saint-Laurent",
+   "trips": 395,
+   "modifications": [
+    {
+     "start_stop_sequence": 28,
+     "end_stop_sequence": 28,
+     "cancelled_stop_ids": [
+      "51205"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_2719"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_55_24",
+   "route_pattern_id": "55_24",
+   "route_id": "55",
+   "direction": "S",
+   "line_description": "Saint-Laurent",
+   "trips": 285,
+   "modifications": [
+    {
+     "start_stop_sequence": 45,
+     "end_stop_sequence": 45,
+     "cancelled_stop_ids": [
+      "53811"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_61_23",
+   "route_pattern_id": "61_23",
+   "route_id": "61",
+   "direction": "W",
+   "line_description": "Wellington",
+   "trips": 200,
+   "modifications": [
+    {
+     "start_stop_sequence": 15,
+     "end_stop_sequence": 15,
+     "cancelled_stop_ids": [
+      "53868"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_66_10",
+   "route_pattern_id": "66_10",
+   "route_id": "66",
+   "direction": "S",
+   "line_description": "The Boulevard",
+   "trips": 179,
+   "modifications": [
+    {
+     "start_stop_sequence": 37,
+     "end_stop_sequence": 37,
+     "cancelled_stop_ids": [
+      "61832"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_66_11",
+   "route_pattern_id": "66_11",
+   "route_id": "66",
+   "direction": "N",
+   "line_description": "The Boulevard",
+   "trips": 179,
+   "modifications": [
+    {
+     "start_stop_sequence": 1,
+     "end_stop_sequence": 1,
+     "cancelled_stop_ids": [
+      "61832"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_1024"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_66_13",
+   "route_pattern_id": "66_13",
+   "route_id": "66",
+   "direction": "N",
+   "line_description": "The Boulevard",
+   "trips": 14,
+   "modifications": [
+    {
+     "start_stop_sequence": 3,
+     "end_stop_sequence": 3,
+     "cancelled_stop_ids": [
+      "61832"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_1024"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_71_12",
+   "route_pattern_id": "71_12",
+   "route_id": "71",
+   "direction": "N",
+   "line_description": "Pointe-Saint-Charles",
+   "trips": 197,
+   "modifications": [
+    {
+     "start_stop_sequence": 26,
+     "end_stop_sequence": 34,
+     "cancelled_stop_ids": [
+      "53722",
+      "52604",
+      "52675",
+      "52615",
+      "52500",
+      "52424",
+      "52326",
+      "52236",
+      "52148"
+     ],
+     "replacement_stop_ids": [
+      "53699"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_71_13",
+   "route_pattern_id": "71_13",
+   "route_id": "71",
+   "direction": "S",
+   "line_description": "Pointe-Saint-Charles",
+   "trips": 194,
+   "modifications": [
+    {
+     "start_stop_sequence": 1,
+     "end_stop_sequence": 8,
+     "cancelled_stop_ids": [
+      "52148",
+      "52238",
+      "52425",
+      "52501",
+      "54308",
+      "52674",
+      "52605",
+      "53723"
+     ],
+     "replacement_stop_ids": [
+      "53699"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_747_16",
+   "route_pattern_id": "747_16",
+   "route_id": "747",
+   "direction": "W",
+   "line_description": "YUL Aéroport Montréal-Trudeau",
+   "trips": 453,
+   "modifications": [
+    {
+     "start_stop_sequence": 7,
+     "end_stop_sequence": 7,
+     "cancelled_stop_ids": [
+      "52483"
+     ],
+     "replacement_stop_ids": [
+      "52463"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_747_17",
+   "route_pattern_id": "747_17",
+   "route_id": "747",
+   "direction": "E",
+   "line_description": "YUL Aéroport Montréal-Trudeau",
+   "trips": 424,
+   "modifications": [
+    {
+     "start_stop_sequence": 3,
+     "end_stop_sequence": 3,
+     "cancelled_stop_ids": [
+      "52326"
+     ],
+     "replacement_stop_ids": [
+      "52329"
+     ],
+     "kept_stop_id": null
+    },
+    {
+     "start_stop_sequence": 11,
+     "end_stop_sequence": 11,
+     "cancelled_stop_ids": [],
+     "replacement_stop_ids": [
+      "52835",
+      "54041"
+     ],
+     "kept_stop_id": "52835"
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_74_7",
+   "route_pattern_id": "74_7",
+   "route_id": "74",
+   "direction": "N",
+   "line_description": "Bridge",
+   "trips": 189,
+   "modifications": [
+    {
+     "start_stop_sequence": 1,
+     "end_stop_sequence": 2,
+     "cancelled_stop_ids": [
+      "61555",
+      "61554"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_74_8",
+   "route_pattern_id": "74_8",
+   "route_id": "74",
+   "direction": "S",
+   "line_description": "Bridge",
+   "trips": 169,
+   "modifications": [
+    {
+     "start_stop_sequence": 15,
+     "end_stop_sequence": 15,
+     "cancelled_stop_ids": [
+      "61555"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_1025"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_74_9",
+   "route_pattern_id": "74_9",
+   "route_id": "74",
+   "direction": "S",
+   "line_description": "Bridge",
+   "trips": 20,
+   "modifications": [
+    {
+     "start_stop_sequence": 11,
+     "end_stop_sequence": 11,
+     "cancelled_stop_ids": [
+      "61555"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_1025"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_79_8",
+   "route_pattern_id": "79_8",
+   "route_id": "79",
+   "direction": "W",
+   "line_description": "Gouin",
+   "trips": 230,
+   "modifications": [
+    {
+     "start_stop_sequence": 24,
+     "end_stop_sequence": 24,
+     "cancelled_stop_ids": [
+      "53800"
+     ],
+     "replacement_stop_ids": [
+      "temp_stop_2708"
+     ],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_814_2",
+   "route_pattern_id": "814_2",
+   "route_id": "814",
+   "direction": "E",
+   "line_description": "Jean-Talon Est / Bélanger",
+   "trips": 155,
+   "modifications": [
+    {
+     "start_stop_sequence": 3,
+     "end_stop_sequence": 3,
+     "cancelled_stop_ids": [
+      "62754"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  },
+  {
+   "entity_id": "web_detour_99_6",
+   "route_pattern_id": "99_6",
+   "route_id": "99",
+   "direction": "W",
+   "line_description": "Villeray",
+   "trips": 177,
+   "modifications": [
+    {
+     "start_stop_sequence": 9,
+     "end_stop_sequence": 10,
+     "cancelled_stop_ids": [
+      "51492",
+      "53783"
+     ],
+     "replacement_stop_ids": [],
+     "kept_stop_id": null
+    }
+   ]
+  }
+ ],
+ "skipped_lines": [],
+ "replacement_stops_left_out": [
+  {
+   "line": "108W",
+   "stop_ids": [
+    "56552"
+   ]
+  },
+  {
+   "line": "140W",
+   "stop_ids": [
+    "temp_stop_2340"
+   ]
+  },
+  {
+   "line": "197E",
+   "stop_ids": [
+    "temp_stop_2674"
+   ]
+  },
+  {
+   "line": "378W",
+   "stop_ids": [
+    "temp_stop_2450"
+   ]
+  },
+  {
+   "line": "411W",
+   "stop_ids": [
+    "61329"
+   ]
+  },
+  {
+   "line": "66S",
+   "stop_ids": [
+    "temp_stop_1024"
+   ]
+  }
+ ],
+ "replacement_roads_left_over": [
+  {
+   "line": "28S",
+   "lengths_m": [
+    75
+   ]
+  }
+ ]
+}
