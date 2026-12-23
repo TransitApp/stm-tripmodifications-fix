@@ -91,6 +91,8 @@ class BuildResult:
     # consumer already has is a redefinition, which it is right to refuse.
     defined_stops: dict[str, SiteStop] = field(default_factory=dict)
     skipped: list[SkippedLine] = field(default_factory=list)
+    # Detoured route patterns that call at a stop twice, by line.
+    loops_left_out: dict[str, list[str]] = field(default_factory=dict)
     dropped_replacements: dict[str, list[str]] = field(default_factory=dict)
     # The length in metres of each replacement road that stands in for no
     # cancelled section. Reported only: one on a trip's shape is still used.
@@ -190,7 +192,7 @@ def _build_line(
         result.unclaimed_replacements[line.key] = unclaimed
 
     cancelled_ids = line_detour.cancelled_stop_ids
-    made_something = False
+    affected = False
 
     for route_pattern_id in route_patterns:
         pattern = feed.pattern_for_route_pattern(route_pattern_id)
@@ -218,7 +220,10 @@ def _build_line(
         )
         if plan is None:
             continue
-        made_something = True
+        affected = True
+        if _is_loop(pattern):
+            result.loops_left_out.setdefault(line.key, []).append(route_pattern_id)
+            continue
         result.plans.append(plan)
         for modification in plan.modifications:
             for stop_id in modification.replacement_stop_ids:
@@ -228,10 +233,19 @@ def _build_line(
                 if site_stop is not None:
                     result.defined_stops[stop_id] = site_stop
 
-    if not made_something:
+    if not affected:
         result.skipped.append(
             SkippedLine(line.key, "no trip pattern running on these dates is affected")
         )
+
+
+def _is_loop(pattern: Pattern) -> bool:
+    """Whether a trip calls at the same stop twice.
+
+    Its predictions can then only be matched by stop_sequence. The STM's
+    TripUpdates keep the scheduled ones, which a modification renumbers.
+    """
+    return len({stop_id for _, stop_id in pattern}) < len(pattern)
 
 
 def _shared_ends(section: Sequence[LatLon], other: Sequence[LatLon]) -> int:
