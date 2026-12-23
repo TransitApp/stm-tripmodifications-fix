@@ -41,6 +41,10 @@ def build_json(result: BuildResult, metadata: dict[str, Any]) -> dict[str, Any]:
         "skipped_lines": [
             {"line": skipped.line_key, "reason": skipped.reason} for skipped in result.skipped
         ],
+        "loops_left_out": [
+            {"line": line, "route_pattern_ids": route_pattern_ids}
+            for line, route_pattern_ids in sorted(result.loops_left_out.items())
+        ],
         "replacement_stops_left_out": [
             {"line": line, "stop_ids": stop_ids}
             for line, stop_ids in sorted(result.dropped_replacements.items())
@@ -103,6 +107,18 @@ def build_markdown(result: BuildResult, metadata: dict[str, Any]) -> str:
             lines.append("")
     else:
         lines.append("The website reports no detour that maps onto a trip running today.")
+        lines.append("")
+
+    if result.loops_left_out:
+        lines.append("## Loops left out")
+        lines.append("")
+        lines.append(
+            "These are detoured but call at a stop twice, so a modification would "
+            "put the STM's predictions on the wrong stops."
+        )
+        lines.append("")
+        for line, route_pattern_ids in sorted(result.loops_left_out.items()):
+            lines.append(f"- {line}: {', '.join(f'`{pattern}`' for pattern in route_pattern_ids)}")
         lines.append("")
 
     if result.dropped_replacements:

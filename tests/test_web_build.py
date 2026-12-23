@@ -180,6 +180,27 @@ def test_a_pattern_running_only_later_in_the_week_is_still_modified():
     assert [plan.route_pattern_id for plan in week.plans] == ["51_1"]
 
 
+def test_a_detour_on_a_loop_is_left_out_and_reported():
+    # 814 East starts and ends at the same stop.
+    feed = static_feed()
+    add_pattern(feed, "51_2", [*(f"S{index}" for index in range(1, 11)), "S1"])
+
+    result = build([one_detour(range(4, 7))], feed, SERVICE_DATES)
+
+    assert [plan.route_pattern_id for plan in result.plans] == ["51_1"]
+    assert result.loops_left_out == {"51E": ["51_2"]}
+
+
+def test_a_line_that_is_only_a_loop_is_not_called_unaffected():
+    feed = static_feed(stops=[*(f"S{index}" for index in range(1, 11)), "S1"])
+
+    result = build([one_detour(range(4, 7))], feed, SERVICE_DATES)
+
+    assert result.plans == []
+    assert result.loops_left_out == {"51E": ["51_1"]}
+    assert result.skipped == []
+
+
 def test_a_line_the_gtfs_does_not_have_is_reported():
     detour = one_detour(range(4, 7))
     result = build([detour], static_feed(route_id="52", direction_id="0"), SERVICE_DATES)

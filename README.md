@@ -277,6 +277,12 @@ cancelled — which is the same service either way.
   replacement stops were left out that way in that snapshot, and four of the
   STM's 168 entities describe a detour the website does not. `web/report.md`
   names both.
+- **It leaves out a detour on a loop.** A trip that calls at a stop twice, as 814
+  does at its terminus, can only have its predictions matched by
+  `stop_sequence`. The STM's TripUpdates count stops on the schedule and a
+  modification renumbers them, so every stop past the detour would get another
+  stop's prediction. `web/report.md` names the patterns; the STM's TripUpdates
+  still mark the stops they skip.
 - **It writes the same detour for a fortnight.** The website carries no dates at
   all and says nothing about how long a detour lasts, so a run writes today's
   service date and the thirteen after it, each carrying the detours as they

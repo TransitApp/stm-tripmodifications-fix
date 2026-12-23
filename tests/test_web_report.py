@@ -45,6 +45,16 @@ def test_the_json_counts_what_was_written():
     assert payload["detours"][0]["modifications"][0]["cancelled_stop_ids"] == ["S4", "S5", "S6"]
 
 
+def test_a_loop_left_out_is_named_in_both_reports():
+    result = BuildResult(loops_left_out={"814E": ["814_2"]})
+
+    payload = build_json(result, METADATA)
+    text = build_markdown(result, METADATA)
+
+    assert payload["loops_left_out"] == [{"line": "814E", "route_pattern_ids": ["814_2"]}]
+    assert "- 814E: `814_2`" in text
+
+
 def test_the_markdown_gives_the_run_of_dates_a_run_wrote():
     text = build_markdown(sample_result(), {**METADATA, "service_dates": WEEK})
 
