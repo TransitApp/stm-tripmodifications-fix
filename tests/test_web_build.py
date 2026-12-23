@@ -156,6 +156,36 @@ def test_a_short_turn_that_serves_a_cancelled_stop_is_modified_too():
     assert spans == {"51_1": [(5, 7)], "51_2": [(3, 5)]}
 
 
+def test_a_pattern_that_already_calls_at_the_replacement_is_left_alone():
+    # 48 East: one pattern skips a stop and calls at another instead, and a
+    # second pattern calls at that other stop on schedule.
+    feed = static_feed(stops=["S1", "S2", "S3", "S5", "S6"])
+    feed.stop_positions["S4"] = at(3 * STOP_SPACING_M)
+    add_pattern(feed, "51_2", ["S1", "S2", "S4", "S5", "S6"])
+    cancelled_line, _ = detour_sections(range(3, 5))
+    stops = [
+        site_stop("S3", 2 * STOP_SPACING_M, cancelled=True),
+        site_stop("S4", 3 * STOP_SPACING_M, replacement=True),
+    ]
+    detour = line_detour(stops, [(cancelled_line, cancelled_line)])
+
+    (plan,) = build([detour], feed, SERVICE_DATES).plans
+
+    assert plan.route_pattern_id == "51_1"
+    assert plan.modifications[0].replacement_stop_ids == ["S4"]
+
+
+def test_a_stop_already_called_at_is_dropped_from_a_longer_replacement_list():
+    replacements = [
+        site_stop("T1", 4.5 * STOP_SPACING_M, DETOUR_OFFSET_M, replacement=True),
+        site_stop("S8", 5.5 * STOP_SPACING_M, DETOUR_OFFSET_M, replacement=True),
+    ]
+
+    (plan,) = build([one_detour(range(4, 7), replacements)], static_feed(), SERVICE_DATES).plans
+
+    assert plan.modifications[0].replacement_stop_ids == ["T1"]
+
+
 def test_a_pattern_with_no_trip_on_any_of_the_dates_is_left_out():
     feed = static_feed()
     feed.calendar = Calendar(weekly={"weekday": ("20260101", "20260102", (True,) * 7)})

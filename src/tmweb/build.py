@@ -12,7 +12,7 @@ from __future__ import annotations
 
 import logging
 from collections.abc import Sequence
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from itertools import pairwise
 
 from tmfix.geometry import (
@@ -417,12 +417,20 @@ def _build_pattern(
     feed: StaticFeed,
     config: BuildConfig,
 ) -> PatternPlan | None:
+    stop_of = dict(pattern)
+    # The flags cover the whole line, so a stop another pattern gains may be one
+    # this pattern calls at anyway. Added again, it would be served twice.
+    scheduled = set(stop_of.values()) - cancelled_ids
+    detours = [
+        replace(detour, stops=[stop for stop in detour.stops if stop.stop_id not in scheduled])
+        for detour in detours
+    ]
+
     placed = _place(detours, shape, config)
     if not placed:
         return None
 
     lengths = cumulative_lengths(shape)
-    stop_of = dict(pattern)
     position_on_shape: dict[int, float] = {}
     for sequence, stop_id in pattern:
         position = feed.position(stop_id)

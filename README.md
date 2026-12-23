@@ -239,7 +239,10 @@ against the line's direction, so every section is turned to run the way
 The flags are read against the line's scheduled stop list, so they apply to
 **every route pattern of that line and direction** whose trips run today, not
 only the one the website draws. A short turn over the same closed street gets
-the same modification, with the stop sequences its own pattern uses.
+the same modification, with the stop sequences its own pattern uses. A pattern
+that already calls at a replacement stop on its schedule does not get it again:
+48 East's detour moves most trips one stop along, onto a stop the line's other
+patterns serve every day.
 
 A replacement stop is named by its ID when a trip running on the feed's dates
 already calls there, and **written out as a `Stop` entity when none does** —
